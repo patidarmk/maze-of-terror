@@ -38,7 +38,7 @@ export const MazeGrid = ({ maze, visibility, playerPos, goalPos, enemies }: Maze
               key={`${y}-${x}`}
               className={cn(
                 "flex items-center justify-center transition-colors duration-500",
-                tile === TILE_TYPE.WALL ? 'bg-slate-800' : 'bg-slate-900',
+                tile === TILE_TYPE.WALL ? 'bg-slate-900' : 'bg-slate-700',
                 !isVisible && 'bg-black',
               )}
               style={{ width: TILE_SIZE, height: TILE_SIZE }}
