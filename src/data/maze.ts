@@ -1,0 +1,53 @@
+export const MAZE_LAYOUT: string[] = [
+  "111111111111111111111",
+  "1S01000001000001000E1",
+  "101101110101110111011",
+  "100000010000010000001",
+  "101110111111110111101",
+  "100010000100000000101",
+  "111011110101111101101",
+  "100000010101000001001",
+  "101111110101111111011",
+  "100001000000010000001",
+  "111111011G11101111111",
+  "100001000000010000001",
+  "101111110101111111011",
+  "100000010101000001001",
+  "111011110101111101101",
+  "100010000100000000101",
+  "101110111111110111101",
+  "100000010000010000001",
+  "110111011101110111011",
+  "1E0000000100000100001",
+  "111111111111111111111",
+];
+
+export const TILE_TYPE = {
+  WALL: 1,
+  PATH: 0,
+};
+
+export const ENTITY_TYPE = {
+  PLAYER: 'S',
+  GOAL: 'G',
+  ENEMY: 'E',
+};
+
+export const GAME_CONFIG = {
+  LANTERN_RADIUS: 2,
+  ENEMY_CHASE_DISTANCE: 7,
+};
+
+export type Position = {
+  x: number;
+  y: number;
+};
+
+export type Enemy = {
+  id: number;
+  initialPos: Position;
+  currentPos: Position;
+  status: 'idle' | 'chasing' | 'returning';
+};
+
+export type GameState = 'playing' | 'won' | 'lost' | 'loading';
